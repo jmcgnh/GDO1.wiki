@@ -7,5 +7,6 @@ More work was required, however. TBD
 * cert
 * port forwarding
 * use https instead of http
+* set up .env file to locate streams, cert, key, etc
 * reliably start as a service on reboot
 * stream naming

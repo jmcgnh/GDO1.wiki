@@ -11,6 +11,7 @@ I've been using STARTSSL for free certs. I don't do this often, so each time I h
 * validate email
 * validate domain
 * generate CSR on nodejs server using preferred external name
+** don't forget to add a DNS entry for this external name
 * request cert using the CSR
 * download cert
 * place certificates in the correct location (/etc/ssl/private) and do some work to get them into the correct format

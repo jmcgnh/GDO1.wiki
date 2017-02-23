@@ -66,7 +66,7 @@ to
 
     directory: process.env.PHANT_STORAGEDIR || '/var/local/phant_streams',
 
-(why twice? and exactly which directory will dotenv find .env in?)
+(why twice? and exactly which directory will dotenv find .env in? Apparently, in my current setup, it finds it at /root/.env which is not a particularly happy, separate place. I'm going to postpone indefinitely trying to do better at configuring these things. The edits to source files will have to be it for now, even though they'll be vulnerable to updates.)
 
 ## Reliably start phant as a service on reboot
 

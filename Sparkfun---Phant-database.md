@@ -2,11 +2,85 @@ I elected to run my own instance of the Sparkfun phant database. One reason is t
 
 Since I have a VMware server running already and I'm somewhat familiar with Tunrkey Linux, I just downloaded and deployed the Turnkey Linux Nodejs server. Once it was up, I was able to do "npm phant" and things started working.
 
-More work was required, however. TBD
+More work was required, however.
 
-* cert
-* port forwarding
-* use https instead of http
-* set up .env file to locate streams, cert, key, etc
-* reliably start as a service on reboot
-* stream naming
+## Cert
+
+I've been using STARTSSL for free certs. I don't do this often, so each time I have to do it I have to relearn the process.
+* sign-in using personal cert
+* validate email
+* validate domain
+* generate CSR on nodejs server using preferred external name
+* request cert using the CSR
+* download cert
+* place certificates in the correct location (/etc/ssl/private) and do some work to get them into the correct format
+* direct phant https_server to use the certs
+
+In lib/https_server.js, I changed the lines:
+
+    var app = {
+       cert: false,
+       key: false
+     };
+
+to look like: 
+
+    var app = {
+       cert: '/etc/ssl/private/cert.pem',
+       key: '/etc/ssl/private/cert.key'
+    };
+  
+(there is probably a better way than having to edit this, but I didn't see any environment variables to govern it via dotenv and I haven't figure out anything better)
+
+
+## Port forwarding
+
+I'm on DSL with dynamically assigned IP addresses, so i use DDNS service dynu.com.
+
+I choose some 5-digit port number to be the external port for phant database on my domain. My router is instructed to forward this port to port 8080 on the nodejs server.
+
+## Use HTTPS instead of HTTP
+
+The only instructions I found on this were at [this Sparkfun/phant issue](https://github.com/sparkfun/phant/issues/197). There a user had modifed https_server.js in a different way than I did, but the advice also said to replace all instances of http_server in the .bin/serve file with https_server
+
+This combination seems to work.
+
+## Set up .env file to locate streams, cert, key, etc
+
+TBD
+
+Meanwhile, I brute-forced the issue by changing .bin/serve as follows around line 20:
+
+    directory: process.env.PHANT_STORAGEDIR || 'phant_streams'
+
+to
+
+    directory: process.env.PHANT_STORAGEDIR || '/var/local/phant_streams'
+
+and again around line 24, but this time with commas
+
+    directory: process.env.PHANT_STORAGEDIR || 'phant_streams',
+
+to
+
+    directory: process.env.PHANT_STORAGEDIR || '/var/local/phant_streams',
+
+(why twice? and exactly which directory will dotenv find .env in?)
+
+## Reliably start phant as a service on reboot
+
+The Turnkey Nodejs server comes with pm2 and forever already installed, but here's what I did:
+
+(based on [#2559](https://github.com/Unitech/pm2/issues/2559))
+
+    # npm install Unitech/pm2#development -g
+    # pm2 update
+    # pm2 startup systemd
+    # pm2 start phant --watch
+    # pm2 save
+
+After that, I did a reboot and verified that phant was restarted on reboot
+
+## Stream naming
+
+For informal use, you can use the stream's alias in the access URL. For uploading, you need to use the proper tokens in your request and to download data programmatically, you appear to need to use the long cryptic stream name. The format of the data coming back is controlled by the suffix. It looks like the .csv or .json formats will be fairly easy to use. You can use things like ?limit=5 and other directives to control how much data is retrieved.

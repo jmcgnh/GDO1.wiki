@@ -88,4 +88,12 @@ For informal use, you can use the stream's alias in the access URL. For uploadin
 
 ## Future plans
 
-As an educational experiment, I'm looking at running a "phant/nodejs" docker container with /var/local/phant_streams as a storage volume for persistent storeage. I've created a fork of sparkfun/phant on GitHub to host this experiment, to which I'll add the customization needed for the parameterization mentioned above. 
+As an educational experiment, I'm looking at running a "phant/nodejs" docker container with /var/local/phant_streams as a storage volume for persistent storeage. I've created a fork of sparkfun/phant on GitHub to host this experiment, to which I'll add the customization needed for the parameterization mentioned above.  
+* Found https://hub.docker.com/r/jturpin/phant/ which works for http service
+* registered with www.npmjs.com so I can publish my results
+* trying to confine my changes to .bin/serve with .env for configuration
+* stuck at attempting to build
+* can't run vagrant on the tiny nodejs appliance, would have to make several adjustments
+* don't know about Grunt yet
+* don't yet see how to switch between http_server.js and http_server.js based on ENV variables
+* have to make major changes to package.json to be able to publish to npmjs.com

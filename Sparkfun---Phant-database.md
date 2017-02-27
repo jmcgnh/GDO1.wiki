@@ -85,3 +85,7 @@ After that, I did a reboot and verified that phant was restarted on reboot
 ## Stream naming
 
 For informal use, you can use the stream's alias in the access URL. For uploading, you need to use the proper tokens in your request and to download data programmatically, you appear to need to use the long cryptic stream name. The format of the data coming back is controlled by the suffix. It looks like the .csv or .json formats will be fairly easy to use. You can use things like ?limit=5 and other directives to control how much data is retrieved.
+
+## Future plans
+
+As an educational experiment, I'm looking at running a "phant/nodejs" docker container with /var/local/phant_streams as a storage volume for persistent storeage. I've created a fork of sparkfun/phant on GitHub to host this experiment, to which I'll add the customization needed for the parameterization mentioned above. 

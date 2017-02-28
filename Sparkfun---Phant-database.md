@@ -92,8 +92,7 @@ As an educational experiment, I'm looking at running a "phant/nodejs" docker con
 * Found https://hub.docker.com/r/jturpin/phant/ which works for http service
 * registered with www.npmjs.com so I can publish my results
 * trying to confine my changes to .bin/serve with .env for configuration
-* stuck at attempting to build
+* stuck at getting dotenv to read my .env file
 * can't run vagrant on the tiny nodejs appliance, would have to make several adjustments
 * don't know about Grunt yet
-* don't yet see how to switch between http_server.js and http_server.js based on ENV variables
 * have to make major changes to package.json to be able to publish to npmjs.com

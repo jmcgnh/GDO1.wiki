@@ -1,3 +1,7 @@
 One thing I would like to do is trim back the GDO1 code to bare necessities as a way to help people get started with the Electric Imp in a simple way, with no extras or fancy stuff.
 
 As a philosophical matter, I would like to approach the partitioning of functions between the various layers. For example, the device code has no state, no local variables, no actions that it takes on its own (the one exception at the moment is the timing of the pulseDoor action, which uses a 3-second delay. I think this exception is okay. The other potential exception - being aware that the door may be transitioning between open and closed because of an earlier action by the device - I want to move out to a higher level, but I'm not sure yet how the agent-side code works well enough to see how to do that yet.
+
+As a practical matter, the mounting of the ultrasonic sensor remains a bit of a problem. The aperture on the cardboard box or the placement of the sensor requires more adjustment because the near-field interference can get interpreted as the door being open when it is actually closed. On possibility is to remount the sensor so that it's attached via a DuPont harness to the circuit board and mounted with the emitter and sensor exposed through correctly sized and spaced holes with no possible interference.
+
+For at least the debugging period, it might be worth setting up a Raspberry Pi camera in a position where the state of the garage doors can be observed independently of the sensor readings.

@@ -91,8 +91,11 @@ For informal use, you can use the stream's alias in the access URL. For uploadin
 As an educational experiment, I'm looking at running a "phant/nodejs" docker container with /var/local/phant_streams as a storage volume for persistent storeage. I've created a fork of sparkfun/phant on GitHub to host this experiment, to which I'll add the customization needed for the parameterization mentioned above.  
 * Found https://hub.docker.com/r/jturpin/phant/ which works for http service
 * registered with www.npmjs.com so I can publish my results
-* trying to confine my changes to .bin/serve with .env for configuration
-* stuck at getting dotenv to read my .env file and attaching to the designated phant_streams directory
+* trying to confine my changes to .bin/serve with .env for configuration (this seems to be working)
+* if specifying the system cert and key files, needs to run as root in order to be able to read them
 * can't run vagrant on the tiny nodejs appliance, would have to make several adjustments
 * don't know about Grunt yet
 * have to make major changes to package.json to be able to publish to npmjs.com
+
+* next step: acquire a new cert just for the database, put the files where phant can find them, see if that works
+* switch to using LetsEncrypt certs?

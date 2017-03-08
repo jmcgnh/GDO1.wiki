@@ -16,7 +16,7 @@ which appeared to run successfully.
 
 Next step was to run
 
-certbot certonly
+`certbot certonly`
 
 which ran into a python2-dialog error. Fortunately, other people have run into this, so I found
 

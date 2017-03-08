@@ -34,5 +34,5 @@ Then I found I had to stop the currently running nginx instance on port 443
 
 `sudo systemctl stop nginx`
 
-And I finally got what appeared to be successful results
+And I finally got what appeared to be successful results. These files, however, do not look like the .key or .cert files I ultimately need. Also, these certs only last 90 days, so I need to configure a cron job to renew them in a timely manner and put the results in the proper format and location.
 

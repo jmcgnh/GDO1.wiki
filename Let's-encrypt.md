@@ -6,11 +6,11 @@ https://certbot.eff.org/#debianjessie-nginx
 
 Created file named /etc/apt/sources.list.d/letsencrypt.sources.list containing the line
 
-deb http://ftp.debian.org/debian jessie-backports main
+`deb http://ftp.debian.org/debian jessie-backports main`
 
 then did 
 
-sudo apt-get install certbot -t jessie-backports
+`sudo apt-get install certbot -t jessie-backports`
 
 which appeared to run successfully.
 
@@ -24,15 +24,15 @@ https://lists.debian.org/debian-backports/2016/08/msg00069.html
 
 which suggested doing
 
-sudo apt-get install python-dialog=3.3.0-2~bpo8+1
+`sudo apt-get install python-dialog=3.3.0-2~bpo8+1`
 
 This solved the dialog error. The next error is that I wanted to run certbot standalone, so I had to supply work, log, and config directories
 
-certbot --config-dir config --logs-dir logs --work-dir work certonly
+`certbot --config-dir config --logs-dir logs --work-dir work certonly`
 
 Then I found I had to stop the currently running nginx instance on port 443
 
-sudo systemctl stop nginx
+`sudo systemctl stop nginx`
 
 And I finally got what appeared to be successful results
 

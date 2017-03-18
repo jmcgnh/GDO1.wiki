@@ -15,7 +15,7 @@ Since I acquired a kit with plenty of headers and DuPont harness connectors, I w
 
 But, when I finally get everything assembled, velcroed, screwed, etc and plugged in, it doesn't work. Diagnosing while standing on top of a ladder is a pain and just a bit dangerous. I tried a few things to bring the business down to ground level. I jury-rigged an ethernet cable breakout on a piece of cardboard. Got some alligator clips as easier targets for the test probes on my multimeter&mdash;but nothing is making much sense.
 
-Days later (I'm not doing this continuously, it goes by fits and starts and some bouts I have to give up and in other instances something starts working again that wasn't working last time. I certainly don't know everything that went wrong, but I did come to a couple of conclusions:
+Days later (I'm not doing this continuously, it goes by fits and starts and some bouts I have to give up and in other instances something starts working again that wasn't working last time), I certainly don't know everything that went wrong, but I did come to a couple of conclusions:
 
 1. When I soldered the header pins onto the April board, a couple of pins slipped so that I didn't get a snug seat. I clipped off the extra length on those two pins and now the board seats properly in the female header. Connectivity checked on all the pins as well. The RJ45 breakout board is not passing but the other two connectors are fine. This may explain the puzzling results I got trying to check the RJ45 connection.
 

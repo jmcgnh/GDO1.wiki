@@ -2,7 +2,7 @@ One of the goals of the project is to control two garage doors using just one El
 
 I figured it was possible to do this using two identically built boards, connecting the two with an Ethernet cable. There are 5 conductors needed: VCC, Gnd, Trigger, Echo, and Relay. A jumper plugged into the header intended for the April breakout board could redirect the signals going across the Ethernet cable.
 
-More elaborations: I'd like to have a status database. Aaron initially used the Sparkfun database, free tier. I created a small server instance on my home server using the Turnkey Linux Node.js appliance and installed the "phant" database engine from Sparkfun on it. I used StartSSL for an SSL cert and set up port forwarding on my home router so the Agent-side code could reach it. There are a couple of steps for getting phant to work with https that could be better documented: the cert locations have to be inserted into https_server.js and the instances of httpServer in the .bin/serve file have to all be replaced with httpsServer. Seems like there should be a better way. (See the page [Sparkfun Phant database](https://github.com/jmcgnh/GDO1/wiki/Sparkfun---Phant-database) for more on this aspect of the project.)
+More elaborations: I'd like to have a status database. Aaron initially used the Sparkfun database, free tier. I created a small server instance on my home server using the Turnkey Linux Node.js appliance and installed the "phant" database engine from Sparkfun on it. (See the page [Sparkfun Phant database](../Sparkfun---Phant-database) for more on this aspect of the project.)
 
 ### Trials and tribulations
 

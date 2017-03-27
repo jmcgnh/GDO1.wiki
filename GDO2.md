@@ -30,3 +30,7 @@ and
   `if( data == "1")`
 
 contrary to what I thought I had read in the documentation, so my failing relay problem was not a problem with the relay at all, just a problem in the code that was not very obvious.
+
+### Not much new to report
+
+But I had a thought. The leads from the garage door opener are supplying 12VDC or something like that. Can I use that to power, if not the Electric Imp, perhaps the ESP8266 device? One of our opener's touchpads is fairly elaborate with a LCD display and motion sensor. Would need a DC level converter but that's not very different from the power supplies for breadboards (though the ones I have on hand want a 9V battery or 9V DC power supply). Will have to do some shopping....

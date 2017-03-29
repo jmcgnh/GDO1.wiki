@@ -12,9 +12,13 @@ I've also enlarged my electonics toolkit somewhat. Breadboards with power suppli
 
 ### First contact
 
-I pulled out my trusty netbook with Windows 7 and went to https://www.wemos.cc/downloads and downloaded the CH340 usb-to-serial driver. Extracted the installer and ran it. Win7 wasn't completely happy with the driver install. Push on to see if it matters.
+I pulled out my trusty netbook with Windows 7 and went to https://www.wemos.cc/downloads and downloaded the CH340 usb-to-serial driver. Extracted the installer and ran it. Win7 wasn't completely happy with the driver install. Push on to see if it matters. How about the driver from www.arduino.eu/ch340g-converter-windows-7-driver-download/? This looks to be largely the same but the README.TXT file is in Chinese. Still, running the setup.exe file resulted in a successful install and Device Manager reports that the USB-Serial device is at COM7.
 
 I then plugged a USB cable between the netbook and the D1 Mini. Got a brief blue LED flash, then nothing. Same blue flash if I depress the little "reset" button.
+
+See if PuTTy can talk to it... Well, not exactly. I tried various speed settings and got no response. I then tried pushing the device's reset button and got some readable text on the screen, but it ends with garbage and I can't type in the AT\r\n command without it echoing back more garbage. So something's wrong and something's right about the speed selection, but I don't seem to be on the track to solve this.
+
+Maybe one of the flashing tools will do better.
 
 
 

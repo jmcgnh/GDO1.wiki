@@ -12,6 +12,9 @@ I've also enlarged my electonics toolkit somewhat. Breadboards with power suppli
 
 ### First contact
 
-I pulled out my trusty netbook with Windows 7 and went to https://www.wemos.cc/downloads and downloaded the CH340 usb-to-serial driver.
+I pulled out my trusty netbook with Windows 7 and went to https://www.wemos.cc/downloads and downloaded the CH340 usb-to-serial driver. Extracted the installer and ran it. Win7 wasn't completely happy with the driver install. Push on to see if it matters.
 
-I then plugged a USB cable between the netbook and the D1 Mini.
+I then plugged a USB cable between the netbook and the D1 Mini. Got a brief blue LED flash, then nothing. Same blue flash if I depress the little "reset" button.
+
+
+

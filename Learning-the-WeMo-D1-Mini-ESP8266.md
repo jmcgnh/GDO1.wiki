@@ -35,6 +35,10 @@ Excellent. Crouton seems to work just fine. I may add it to one of my other Chro
 
 Still trying to assemble the toolchain for doing nodemcu....
 
+I found this site to be particularly helpful:
+
+http://www.cnx-software.com/2015/10/29/getting-started-with-nodemcu-board-powered-by-esp8266-wisoc/
+
 ### First Contact Achieved!
 
 Alright, now we're finally getting somewhere.

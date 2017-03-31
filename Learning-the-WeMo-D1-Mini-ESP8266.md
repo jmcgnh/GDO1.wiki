@@ -1,5 +1,10 @@
 Following Aaron (secretsciencelab.com), I started out with the Electric Imp. He also turned me on to the ESP8266 wifi-enabled microcontroller.
 
+http://secretsciencelab.com/how-to-start-using-nodemcu-for-wifi-projects-goodbye-arduino/
+
+https://github.com/secretsciencelab/nodemcu-skeleton
+
+
 ### Sourcing
 
 These little guys are pretty cheap. I used the aliexpress.com website to source a couple and the prices were around $4.00 and under, some with free shipping. Shipping time is rather slow, however, so it was over a month between ordering and having one show up in my PO box.
@@ -8,7 +13,7 @@ https://www.aliexpress.com/store/product/D1-mini-Mini-NodeMcu-4M-bytes-Lua-WIFI-
 
 Searching around, I found some that were clones and some somewhat larger evaluation boards. While I was browsing at AliExpress, I also acquired some other sensors, relays, and other bits, without having a particular project in mind, yet.
 
-I've also enlarged my electonics toolkit somewhat. Breadboards with power supplies; a kit of LEDs, resistors and capacitors; a few small 3-wire voltmeters; various gauges of hookup wire; Dupont harness pins and shells, plus a crimper and a new wire stripper (still trying to get to better-than-50% success rate on making connections).
+I've also enlarged my electronics toolkit somewhat. Breadboards with power supplies; a kit of LEDs, resistors and capacitors; a few small 3-wire voltmeters; various gauges of hookup wire; Dupont harness pins and shells, plus a crimper and a new wire stripper (still trying to get to better-than-50% success rate on making connections).
 
 ### First contact attempted
 
@@ -61,4 +66,4 @@ And executed my first line of code on the ESP8266:
 >print ("Hello world")
 Hello world
 
-So now I'm off to figure out what to do next. There seem to be tons of examples around.
+So now I'm off to figure out what to do next. Have to learn more eLua. There seem to be tons of examples around. One thing I'm curious about is whether it's actually possible to do HTTPS with these little guys. Some of the places I've looked are lamenting that it doesn't really work.

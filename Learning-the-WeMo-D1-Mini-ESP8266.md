@@ -45,29 +45,29 @@ Alright, now we're finally getting somewhere.
 
 Installed Python and friends with
 
- sudo apt-get install python-pip
+     sudo apt-get install python-pip
 
 Installed epstool with
 
- pip esptool
+     pip esptool
 
 (this is a per-user copy, not systemwide).
 
 I downloaded the whole repo at Github nodemcu/nodemcu-firmware and found what may be the latest available firmware under the pre-build/0.9.6 directory
 
-sudo ~/.local/bin/esptool.py --port /dev/ttyUSB0 write_flash 0x00000 nodemcu_20150216.bin
+    sudo ~/.local/bin/esptool.py --port /dev/ttyUSB0 write_flash 0x00000 nodemcu_20150216.bin
 
 which seems to have worked.
 
 I've never used minicom before, but this command seems to have gotten me started:
 
- sudo minicom --device /dev/ttyUSB0
+     sudo minicom --device /dev/ttyUSB0
 
 Set the com params for 9600 8N1
 
 And executed my first line of code on the ESP8266:
 
->print ("Hello world")
-Hello world
+    >print ("Hello world")
+    Hello world
 
 So now I'm off to figure out what to do next. Have to learn more eLua. There seem to be tons of examples around. One thing I'm curious about is whether it's actually possible to do HTTPS with these little guys. Some of the places I've looked are lamenting that it doesn't really work.

@@ -11,7 +11,11 @@ These little guys are pretty cheap. I used the aliexpress.com website to source 
 
 https://www.aliexpress.com/store/product/D1-mini-Mini-NodeMcu-4M-bytes-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266/1331105_32529101036.html
 
-Searching around, I found some that were clones and some somewhat larger evaluation boards. While I was browsing at AliExpress, I also acquired some other sensors, relays, and other bits, without having a particular project in mind, yet.
+Searching around, I found some that were clones and some somewhat larger evaluation boards. While I was browsing at AliExpress, I also acquired some other sensors, relays, and other bits, without having a particular project in mind, yet. One of the boards I ordered was this slightly more expensive version of the NodeMCU V3 which exposes a few more IO pins.
+
+https://www.aliexpress.com/item/NodeMCU-V3-Lua-WIFI-module-integration-of-ESP8266-extra-memory-32M-flash-USB-serial-CH340G/32739832131.html?spm=2114.13010608.0.0.CPiCPQ
+
+(Note: it talks about "extra memory" but this and the D1 mini both have the same amount: 32 megaBITS or 4 megabytes.)
 
 I've also enlarged my electronics toolkit somewhat. Breadboards with power supplies; a kit of LEDs, resistors and capacitors; a few small 3-wire voltmeters; various gauges of hookup wire; Dupont harness pins and shells, plus a crimper and a new wire stripper (still trying to get to better-than-50% success rate on making connections).
 
@@ -69,5 +73,7 @@ And executed my first line of code on the ESP8266:
 
     >print ("Hello world")
     Hello world
+
+I followed the same path with the NodeMCU V3 board, so that appears to be working, too.
 
 So now I'm off to figure out what to do next. Have to learn more eLua. There seem to be tons of examples around. One thing I'm curious about is whether it's actually possible to do HTTPS with these little guys. Some of the places I've looked are lamenting that it doesn't really work.

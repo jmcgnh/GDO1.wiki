@@ -25,3 +25,7 @@ Maybe one of the flashing tools will do better.
 Aaron recommends talking from Linux. I've taken one of my Chromebooks and am installing Crouton (Ubuntu Xenial) on it. I consider this my first portable Linux device (the Raspberry Pi was portable, in a sense, but not in a useful way).
 
 First had to put the Chromebook in Developer mode, which caused it to lose not just its memory but also its ability to boot into anything but the Recovery mode screen. Had to find a non-SanDisk flash drive and build the recovery image corresponding to the original ChromeOS on the Chromebook and restore to that image first, before starting on the Crouton install. I've been somewhat interested in doing this for a while, so it was good to have this impetus to try it. Now I just need to have a few projects get to a completion phase rather than to push more projects onto the stack.
+
+Excellent. Crouton seems to work just fine. I may add it to one of my other Chromebooks.
+
+Still trying to assemble the toolchain for doing nodemcu....

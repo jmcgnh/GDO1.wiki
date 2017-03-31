@@ -10,7 +10,7 @@ Searching around, I found some that were clones and some somewhat larger evaluat
 
 I've also enlarged my electonics toolkit somewhat. Breadboards with power supplies; a kit of LEDs, resistors and capacitors; a few small 3-wire voltmeters; various gauges of hookup wire; Dupont harness pins and shells, plus a crimper and a new wire stripper (still trying to get to better-than-50% success rate on making connections).
 
-### First contact
+### First contact attempted
 
 I pulled out my trusty netbook with Windows 7 and went to https://www.wemos.cc/downloads and downloaded the CH340 usb-to-serial driver. Extracted the installer and ran it. Win7 wasn't completely happy with the driver install. Push on to see if it matters. How about the driver from www.arduino.eu/ch340g-converter-windows-7-driver-download/? This looks to be largely the same but the README.TXT file is in Chinese. Still, running the setup.exe file resulted in a successful install and Device Manager reports that the USB-Serial device is at COM7.
 
@@ -29,3 +29,36 @@ First had to put the Chromebook in Developer mode, which caused it to lose not j
 Excellent. Crouton seems to work just fine. I may add it to one of my other Chromebooks.
 
 Still trying to assemble the toolchain for doing nodemcu....
+
+### First Contact Achieved!
+
+Alright, now we're finally getting somewhere.
+
+Installed Python and friends with
+
+ sudo apt-get install python-pip
+
+Installed epstool with
+
+ pip esptool
+
+(this is a per-user copy, not systemwide).
+
+I downloaded the whole repo at Github nodemcu/nodemcu-firmware and found what may be the latest available firmware under the pre-build/0.9.6 directory
+
+sudo ~/.local/bin/esptool.py --port /dev/ttyUSB0 write_flash 0x00000 nodemcu_20150216.bin
+
+which seems to have worked.
+
+I've never used minicom before, but this command seems to have gotten me started:
+
+ sudo minicom --device /dev/ttyUSB0
+
+Set the com params for 9600 8N1
+
+And executed my first line of code on the ESP8266:
+
+>print ("Hello world")
+Hello world
+
+So now I'm off to figure out what to do next. There seem to be tons of examples around.

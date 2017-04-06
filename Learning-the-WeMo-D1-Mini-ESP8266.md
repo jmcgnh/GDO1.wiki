@@ -53,7 +53,7 @@ Installed Python and friends with
 
 Installed epstool with
 
-     pip esptool
+     pip install esptool
 
 (this is a per-user copy, not systemwide).
 

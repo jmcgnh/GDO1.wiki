@@ -77,3 +77,11 @@ And executed my first line of code on the ESP8266:
 I followed the same path with the NodeMCU V3 board, so that appears to be working, too.
 
 So now I'm off to figure out what to do next. Have to learn more eLua. There seem to be tons of examples around. One thing I'm curious about is whether it's actually possible to do HTTPS with these little guys. Some of the places I've looked are lamenting that it doesn't really work.
+
+### Second contact
+
+After installing/re-installing crouton, I tried some of the examples from the NodeMcu webpage
+
+https://nodemcu.com/index_en.html
+
+and got connected to my home wifi and received the webpage (just says "Hello from NodeMcu") from the simple HTTP server you can type in with 7 lines. The simple server doesn't close the connection when it's done, but you can see the entire text of the request posted in the minicom window.

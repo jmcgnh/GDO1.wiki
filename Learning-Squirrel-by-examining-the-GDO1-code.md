@@ -1,8 +1,8 @@
-### Disclaimer
+##### Disclaimer
 
 I'm new to Squirrel, but not to programming, so I sat down with Aaron's code, as sometimes simplified or commented by me, specifically from the [V0.5.0](https://github.com/jmcgnh/GDO1/tree/V0.5.0) release point, and made some observations. I cannot claim that they are those of an expert Squirrel or Electric Imp programmer, as I consider myself a newbie on those fronts.
 
-### Device-side code
+## Device-side code
 
 Ok, I think I found the original code for the ultrasonic sensor at
 
@@ -36,10 +36,22 @@ I'd also like to point to the constructor for this class, which uses the bindenv
 
 There is also potential for confusion from using variables _trig_ and _echo_ as virtual parameters for the constructor and, later, outside the class declaration, as global variables. In this code, the problem of confusion is pretty low, since the only call uses the same-named global variables as the actual parameters.
 
+##### Experimental results
+
+I ran some timing experiments <!--- at Builds #124 and #125 --> to measure how long the various calls take:
+
+Two successive calls to the _hu routine are separated by 23 to 24 microseconds. This has been consistent over several measurements.
+
+Surrounding the 3 calls to set the pin value with _hu calls yields a duration 70 to 71 microseconds. Adding a fourth call to set the pin value raises this to 87 microseconds. From this, I conclude that the IO pin writes take about 16-17 microseconds.
+
+So the conclusion here is that there's no way with this interface to do an exact 10 microsecond pulse. The programmer's original choice &mdash; to use successive calls to write 0, then 1, then 0 &mdash; appears to be justified.
+
+According to what I read at <https://forums.electricimp.com/discussion/4332/minimum-gpio-pulse-width>, it might be possible to gain more precise control over the output. To get a 10 microsecond pulse, do SPI.configure with SIMPLEX_TX + NO_SCLK and clock rate of 100 kHz then write a byte with just one bit set. I don't have a way to measure this, so I'll just have to leave it as a possibility.
+
 #### root scope
 
 At the end of the file there are several declarations of global variables. The convention in Squirrel is one I've not encountered before, where the declarations are unscoped "new slot" operations (using <- instead of =). That's a little too subtle for me to be entirely comfortable with it.
 
-### Agent-side code
+## Agent-side code
 
 ##### _TBS_

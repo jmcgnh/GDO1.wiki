@@ -27,3 +27,7 @@ Most of the microcontroller/robotics/bit-banging stuff on Raspberry Pi takes pla
 The NodeMCU programming environment is eLua, which I have not yet started to take a look at.
 
 I'm still going to pursue the Squirrel code for my GDO1 project, but eventually I expect to redo it using the D1 Mini, which will require grappling harder with the security of IoT.
+
+#### ATTiny85 - what might it be good for?
+
+One thing I can imaging wanting to use outboard MCUs for is tighter hardware control. For instance, on the Electric Imp, using the ultrasonic rangefinder, I was finding that I could expect around 10-100 microsecond resolution on the echo timing, depending on whether it was using a busy loop or relying on callbacks. To tighten that up, I'd be interested in seeing if a dedicated '85 could consistently get that resolution down to the 1-10 microsecond range, perhaps reporting out via simulated UART. It would be a project.

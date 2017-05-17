@@ -19,6 +19,12 @@ https://www.aliexpress.com/item/NodeMCU-V3-Lua-WIFI-module-integration-of-ESP826
 
 I've also enlarged my electronics toolkit somewhat. Breadboards with power supplies; a kit of LEDs, resistors and capacitors; a few small 3-wire voltmeters; various gauges of hookup wire; Dupont harness pins and shells, plus a crimper and a new wire stripper (still trying to get to better-than-50% success rate on making connections).
 
+I also saw the "Witty Cloud" version of the ESP8266 at
+
+https://www.aliexpress.com/wholesale?SearchText=witty+cloud+esp8266
+
+which includes a couple of integrated components and has a detachable programming shield.
+
 ### First contact attempted
 
 I pulled out my trusty netbook with Windows 7 and went to https://www.wemos.cc/downloads and downloaded the CH340 usb-to-serial driver. Extracted the installer and ran it. Win7 wasn't completely happy with the driver install. Push on to see if it matters. How about the driver from www.arduino.eu/ch340g-converter-windows-7-driver-download/? This looks to be largely the same but the README.TXT file is in Chinese. Still, running the setup.exe file resulted in a successful install and Device Manager reports that the USB-Serial device is at COM7.

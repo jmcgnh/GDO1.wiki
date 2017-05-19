@@ -102,3 +102,9 @@ As an educational experiment, I'm looking at running a "phant/nodejs" docker con
 ## CPU usage question
 
 When running on its own Turnkey nodejs host (as a virtual machine), I see approximately 50% CPU usage, which looks like there's something in a single-thread busy loop. Right now, this isn't causing a lot of trouble, but it makes Phant a bad neighbor. Debugging nodejs applications is a whole new territory for me.
+
+### Hints
+
+The logfiles for phant appear under /root/.pm2/logs
+
+So far, the indication is that something is repeatedly trying to restart phant (although it is already running) and that restart fails when it finds it can't bind to port 8080 (because that's where the already running instance is). Perhaps this is a problem with my pm2 configuration?

@@ -98,3 +98,7 @@ As an educational experiment, I'm looking at running a "phant/nodejs" docker con
 
 * next step: acquire a new cert just for the database; put the files where phant can find them as user 'node';
 * switch to using LetsEncrypt certs?
+
+## CPU usage question
+
+When running on its own Turnkey nodejs host (as a virtual machine), I see approximately 50% CPU usage, which looks like there's something in a single-thread busy loop. Right now, this isn't causing a lot of trouble, but it makes Phant a bad neighbor. Debugging nodejs applications is a whole new territory for me.

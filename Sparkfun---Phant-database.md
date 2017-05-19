@@ -108,3 +108,17 @@ When running on its own Turnkey nodejs host (as a virtual machine), I see approx
 The logfiles for phant appear under /root/.pm2/logs
 
 So far, the indication is that something is repeatedly trying to restart phant (although it is already running) and that restart fails when it finds it can't bind to port 8080 (because that's where the already running instance is). Perhaps this is a problem with my pm2 configuration?
+
+pm2 ls - shows running apps
+
+Once you figure out which index is causing the problem, it can be stopped with
+
+pm2 stop N --watch 0
+
+where N is the index, usually 0 or 1.
+
+But for a more final solution, just do
+
+pm2 delete N
+
+to get rid of the "extra" process. I then rebooted and checked that there was just one instance running. Checking the status from the vSphere app, I see that the node is now running with minimal CPU.

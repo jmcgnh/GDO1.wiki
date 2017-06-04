@@ -1,4 +1,4 @@
-[[Welcome to GDO1]]
+[[GDO1]]
 
 [[GDO1 simplified]]
 

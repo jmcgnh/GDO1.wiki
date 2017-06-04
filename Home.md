@@ -1,5 +1,7 @@
 Welcome to the GDO1 wiki!
 
+[[GDO1]]
+
 [[GDO1 simplified]]
 
 [[Learning Squirrel by examining the GDO1 code]]

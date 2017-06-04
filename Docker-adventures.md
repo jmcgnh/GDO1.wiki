@@ -28,6 +28,28 @@ https://github.com/rancher/os/issues/1090
 
 I rebooted from the ISO and mounted the installed-to-disk filesystem. In order to enable ssh logins, I did my usual copy of one of my .ssh folders from a different system into the /home/rancher/.ssh folder on the target. I also had to revisit it and chown rancher:rancher this .ssh folder and contents. Once I had done that, I was able to use ssh to login on the rancher username. The cloud-config.yml files looked right to me (but what do I know), however the ssh keys there were not being honored. There are quite a few error messages showing on the VM console as the machine boots up, but I haven't been able to capture those to see if they help. The stored logs in /var/log on the target file system did not appear to contain those error messages.
 
+===
+
+OK, some more becomes clear on RancherOS. The file user_config.yml file was not right and failed to parse. Fixed it, so maybe the .ssh folder is no longer needed.
+
+Needed to run 
+
+    sudo ros service enable open-vm-tools
+
+and reboot in order to set up communication with ESXi kernel.
+
+===
+
+Also set up an Alpine-virtual instance. Installation required a lot more work than I expected for such a tiny distribution. After installation, needed some additional stuff.
+
+    apk rsync vim open-vm-tools
+
+The triggers for open-vm-tools did not quite do everything needed. 
+
+    rc-update add open-vm-tools
+
+    rc-service open-vm-tools start
+
 ## _Docker Containers_ by Christopher Negus
 
 I splurged on buying this book at Barnes and Noble. What helped clinch the deal was that it also appears to get into Kubernetes, which is something one of my fellow robotics team mentors had mentioned as their next step beyond docker containers. I'm making my way through the book, step by step. It looks like I want to set up my own local container registry next so I don't keep on messing with the global docker name space ("phantj" anyone?). I still have a modest amount of space available on my home server, but I'm going to have to add some more datastore volumes to keep this up.

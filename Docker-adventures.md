@@ -4,6 +4,8 @@ https://www.quora.com/What-are-the-most-common-failures-in-a-Docker-Container-ba
 
 https://thehftguy.com/2016/11/01/docker-in-production-an-history-of-failure/
 
+https://thehftguy.com/2017/02/23/docker-in-production-an-update/
+
 https://news.ycombinator.com/item?id=12872304
 
 but there are also some people who seem to be using Docker successfully. For me, as an amateur hobbyist, failure may not be my biggest worry. But with the very small exposure I've had so far, I can see that there are certain immaturities in this technology.

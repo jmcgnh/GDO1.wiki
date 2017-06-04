@@ -1,5 +1,3 @@
-Welcome to the GDO1 wiki!
-
 This project was sparked by a post by Aaron of secretsciencelab.com
 
 [http://secretsciencelab.com/diy-electric-imp-wifi-garage-opener-sensor-for-under-50-weekend-project/](http://secretsciencelab.com/diy-electric-imp-wifi-garage-opener-sensor-for-under-50-weekend-project/)

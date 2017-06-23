@@ -39,3 +39,24 @@ I was also reading about off-line operation, the _nv_ table, and this thread sum
 
 <!-- I should go through and replace comment URLs with discussion URLs when appropriate. -->
 So my tentative conclusion is that incoming _pulseDoor_ requests should start a dead time during which no additional requests will be honored. The _senseDoorState_ can be suppressed or delayed for this dead time interval so that the reported door state during door transitions (between open and closed) is not too misleading. (Just measured the door cycle time: about 15s up or down. In the event that door encounters an obstacle and fails to close, we would not see the final state until about 30 seconds after the button push.) At the expiration of the dead time interval, we would want to generate an automatic report of the final door state [not having to be asked and because the state may not be changed from the previous report]. The other wrinkle is that we share the trigger pin between two ultrasonic sensors, and can't reliably monitor the two echo pins simultaneously [or can we?]. This need for mutual exclusion may argue against having separate, independent garage door objects.)
+
+### Data logger/databases/dashboards
+
+Sparkfun/Phant - already covered elsewhere in this wiki  
+Thinger.io - no Electric Imp support - https://github.com/thinger-io  
+Nimbits - another possibility, including installing private server instance - https://github.com/nimbits-admin/nimbits-io  
+Freeboard - free public dashboards - https://freeboard.io/  
+Thingspeak - https://thingspeak.com/ - recommended by Aaron  
+FluentD - http://www.fluentd.org/architecture - don't know pricing on "Treasure Data" repository. but it has a free tier  
+The Thing System - http://thethingsystem.com/index.html  
+SensorCloud - http://www.sensorcloud.com/ - has a free tier  
+Adafruit.io - not clear if there's a way to talk to it from Electric Imp, has a free tier
+Node-RED - http://nodered.org/ - web-based
+
+### Other OSes, Other Boards
+
+Contiki - http://www.contiki-os.org/ - looks interesting, but not sure it can be used for this project  
+RIOT - http://riot-os.org/  
+FreeRTOS - http://www.freertos.org/  
+Pinoccio - https://www.crowdsupply.com/pinoccio/mesh-sensor-network - higher price point than Imp, but has some very attractive features
+TinyOS - http://www.tinyos.net/  

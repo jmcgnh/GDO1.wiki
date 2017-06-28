@@ -1,4 +1,4 @@
-I'm beginning to feel like I'm reaching closure on the single-board computer and micro-controller side.
+I was beginning to feel like I had reached closure on the single-board computer and micro-controller side. _Closure, ha! Then I started looking at the wide variety of microcontrollers available at Newark and discovered that I've mostly just scratched the surface. So this "survey" is just looking at the part of the market that is a) cheap and b) plentifully supported for hobbyists._ 
 
 Full-blown Raspberry Pi 3 - $35 - runs Linux, reasonably fast, rather power hungry, adding memory card, mouse, keyboard, display gets you a functioning desktop computer but not very good on disk storage. Cheap little brother, the Zero is $5 and the Zero-W, with wifi, is $10.
 

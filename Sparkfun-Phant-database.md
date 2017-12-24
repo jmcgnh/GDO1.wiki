@@ -1,6 +1,12 @@
+### December 2017 - Phant declared dead
+
+Earlier this month, Sparkfun announced that Phant was no longer being developed or supported. See https://github.com/sparkfun/phant/blob/master/README.md
+
+## Personal Phant Database
+
 I elected to run my own instance of the Sparkfun phant database. One reason is to be able to talk to the instance with https protocol, since using http would expose the private token used to update the database.
 
-Since I have a VMware server running already and I'm somewhat familiar with Tunrkey Linux, I just downloaded and deployed the Turnkey Linux Nodejs server. Once it was up, I was able to do "npm phant" and things started working.
+Since I have a VMware server running already and I'm somewhat familiar with Turnkey Linux, I just downloaded and deployed the Turnkey Linux Nodejs server. Once it was up, I was able to do "npm phant" and things started working.
 
 More work was required, however.
 
@@ -32,6 +38,8 @@ to look like:
     };
   
 (These values should be set up in elsewhere, but it requires some modifications of the .bin/serve script where they are accessed as Phant.httpsServer.cert and Phant.httpsServer.key. Or perhaps there is yet some other way to do this configuration. But I've undone the above modifications to lib/https_server.js on my clone).
+
+**Dec 2017 note: STARTSSL has shut down the free cert service I was using, need to move on to Let's Encrypt.**
 
 ## Port forwarding
 
@@ -122,3 +130,4 @@ But for a more final solution, just do
 pm2 delete N
 
 to get rid of the "extra" process. I then rebooted and checked that there was just one instance running. Checking the status from the vSphere app, I see that the node is now running with minimal CPU.
+

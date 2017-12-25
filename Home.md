@@ -8,6 +8,8 @@ Welcome to the GDO1 wiki!
 
 [[GDO2]]
 
+[[December 2017]]
+
 [[Related links]]
 
 ##### _Rabbit Holes_

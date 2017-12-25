@@ -10,7 +10,7 @@
 
 [[Related links]]
 
-##### _Rabbit Holes_
+###### _Rabbit Holes_
 
 [[Survey of single board computers and microcontrollers]]
 

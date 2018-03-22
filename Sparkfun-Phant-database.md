@@ -81,6 +81,8 @@ The Turnkey Nodejs server comes with pm2 and forever already installed, but here
 
 (based on [#2559](https://github.com/Unitech/pm2/issues/2559))
 
+(depends on git being installed)
+
     # npm install Unitech/pm2#development -g
     # pm2 update
     # pm2 startup systemd

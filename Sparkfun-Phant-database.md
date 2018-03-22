@@ -85,7 +85,7 @@ The Turnkey Nodejs server comes with pm2 and forever already installed, but here
 
     # npm install Unitech/pm2#development -g
     # pm2 update
-    # pm2 startup systemd
+    # pm2 startup systemd                         (or, on Alpine, # pm2 startup openrc)
     # pm2 start phant --watch
     # pm2 save
 

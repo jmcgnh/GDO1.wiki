@@ -86,7 +86,7 @@ The Turnkey Nodejs server comes with pm2 and forever already installed, but here
     # npm install Unitech/pm2#development -g
     # pm2 update
     # pm2 startup systemd                         (or, on Alpine, # pm2 startup openrc)
-    # pm2 start phant --watch
+    # pm2 start phant                             (no longer think it's a good idea to say --watch)
     # pm2 save
 
 After that, I did a reboot and verified that phant was restarted on reboot

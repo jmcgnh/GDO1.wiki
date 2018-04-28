@@ -92,7 +92,7 @@ https://nodemcu.com/index_en.html
 
 and got connected to my home wifi and received the webpage (just says "Hello from NodeMcu") from the simple HTTP server you can type in with 7 lines. The simple server doesn't close the connection when it's done, but you can see the entire text of the request posted in the minicom window.
 
-## More implimentation notes
+## More implementation notes
 
 See my other project where I used the D1 Mini as the processor for a Weather Underground weatherstation:
 

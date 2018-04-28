@@ -6,7 +6,7 @@
 
 [[GDO2]]
 
-[[Updates December 2017 to April 2018]]
+[[Updates - December 2017 to April 2018]]
 
 [[Related links]]
 

@@ -1,3 +1,5 @@
+## December 2017
+
 ## New Electric Imp IDE
 
 I hadn't looked at this code for a while and only just today found that Electric Imp had upgraded their IDE, requiring a bit of code migration. The new IDE works a lot like the old one, so nothing too painful.
@@ -12,3 +14,10 @@ I've been intending for some time to move my Phant server, but now perhaps the f
 
 There's Let's Encrypt to replace StartSSL and I've had some success with the Acme.sh script (https://github.com/Neilpang/acme.sh).
 
+## April 2018
+
+## imp interface changes
+
+Updated code to use imp.net.info().
+
+Phant database still in use.

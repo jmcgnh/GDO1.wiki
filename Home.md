@@ -8,7 +8,7 @@ Welcome to the GDO1 wiki!
 
 [[GDO2]]
 
-[[December 2017]]
+[[Updates - December 2017 to April 2018]]
 
 [[Related links]]
 

@@ -133,3 +133,10 @@ pm2 delete N
 
 to get rid of the "extra" process. I then rebooted and checked that there was just one instance running. Checking the status from the vSphere app, I see that the node is now running with minimal CPU.
 
+#### 2018-05-24
+
+Not only is Phant dead, but the substrate of Nodejs has moved on to the extent that it no longer works unless you go back to an older version. I had hopes of applying some fixes and carrying Phant forward, but I no longer have any expectation that I can get this to work.
+
+The interim workaround is to use the stock Phant code on a stock Turnkey-Linux-Nodejs appliance with HAProxy and acme.sh added in to provide https coverage.
+
+Meanwhile, I have not had much success getting either a Thingspeak server or a Thingsboard server instantiated. Thingsboard opaquely requires Zookeeper, which I think I set up on Rancher, but the install of the Thingsboard stack on Rancher still won't go. I haven't found the recipes for Thingspeak to be much easier to follow. So this improvement will likely take me a while.
